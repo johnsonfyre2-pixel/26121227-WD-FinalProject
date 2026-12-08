@@ -23,4 +23,4 @@ Responsive five-page HTML/CSS/JavaScript website concept using Bootstrap 5.3.3. 
 - Bootstrap Icons
 
 ## Project note
-This is an independent student website concept and is not an official or owner-approved Hair Buzz website. Business information should be confirmed directly with the salon.
+This is an independent student website concept and is not an official or owner-approved Hair Buzz website. Business information is based on publicly available listings and should be confirmed directly with the salon.
